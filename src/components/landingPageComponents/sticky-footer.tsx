@@ -1,6 +1,7 @@
 "use client";
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useState } from "react";
+import Link from "next/link";
 
 export function StickyFooter() {
   const [isAtBottom, setIsAtBottom] = useState(false);
@@ -47,55 +48,42 @@ export function StickyFooter() {
               transition={{ duration: 0.6, delay: 0.1 }}
             >
               <ul className="space-y-2">
-                <li
-                  className="hover:underline cursor-pointer transition-colors"
-                  style={{ color: "#121113" }}
-                  onMouseEnter={(e) => ((e.target as HTMLElement).style.color = "rgba(18, 17, 19, 0.8)")}
-                  onMouseLeave={(e) => ((e.target as HTMLElement).style.color = "#121113")}
-                >
-                  Features
+                <li>
+                  <Link href="/#features" className="hover:underline transition-colors" style={{ color: "#121113" }}>
+                    Features
+                  </Link>
                 </li>
-                <li
-                  className="hover:underline cursor-pointer transition-colors"
-                  style={{ color: "#121113" }}
-                  onMouseEnter={(e) => ((e.target as HTMLElement).style.color = "rgba(18, 17, 19, 0.8)")}
-                  onMouseLeave={(e) => ((e.target as HTMLElement).style.color = "#121113")}
-                >
-                  Pricing
+                <li>
+                  <Link href="/#pricing" className="hover:underline transition-colors" style={{ color: "#121113" }}>
+                    Pricing
+                  </Link>
                 </li>
-                <li
-                  className="hover:underline cursor-pointer transition-colors"
-                  style={{ color: "#121113" }}
-                  onMouseEnter={(e) => ((e.target as HTMLElement).style.color = "rgba(18, 17, 19, 0.8)")}
-                  onMouseLeave={(e) => ((e.target as HTMLElement).style.color = "#121113")}
-                >
-                  FAQ
+                <li>
+                  <Link href="/#faq" className="hover:underline transition-colors" style={{ color: "#121113" }}>
+                    FAQ
+                  </Link>
                 </li>
               </ul>
               <ul className="space-y-2">
-                <li
-                  className="hover:underline cursor-pointer transition-colors"
-                  style={{ color: "#121113" }}
-                  onMouseEnter={(e) => ((e.target as HTMLElement).style.color = "rgba(18, 17, 19, 0.8)")}
-                  onMouseLeave={(e) => ((e.target as HTMLElement).style.color = "#121113")}
-                >
-                  Privacy
+                <li>
+                  <Link href="/privacy-policy" className="hover:underline transition-colors" style={{ color: "#121113" }}>
+                    Privacy Policy
+                  </Link>
                 </li>
-                <li
-                  className="hover:underline cursor-pointer transition-colors"
-                  style={{ color: "#121113" }}
-                  onMouseEnter={(e) => ((e.target as HTMLElement).style.color = "rgba(18, 17, 19, 0.8)")}
-                  onMouseLeave={(e) => ((e.target as HTMLElement).style.color = "#121113")}
-                >
-                  Terms
+                <li>
+                  <Link href="/terms" className="hover:underline transition-colors" style={{ color: "#121113" }}>
+                    Terms
+                  </Link>
                 </li>
-                <li
-                  className="hover:underline cursor-pointer transition-colors"
-                  style={{ color: "#121113" }}
-                  onMouseEnter={(e) => ((e.target as HTMLElement).style.color = "rgba(18, 17, 19, 0.8)")}
-                  onMouseLeave={(e) => ((e.target as HTMLElement).style.color = "#121113")}
-                >
-                  Contact
+                <li>
+                  <Link href="/refund-policy" className="hover:underline transition-colors" style={{ color: "#121113" }}>
+                    Refund Policy
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/contact" className="hover:underline transition-colors" style={{ color: "#121113" }}>
+                    Contact
+                  </Link>
                 </li>
               </ul>
             </motion.div>
