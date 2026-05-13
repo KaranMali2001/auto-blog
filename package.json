@@ -74,7 +74,16 @@
     "overrides": {
       "@types/react": "19.2.2",
       "@types/react-dom": "19.2.2"
-    }
+    },
+    "onlyBuiltDependencies": [
+      "@clerk/shared",
+      "core-js",
+      "core-js-pure",
+      "es5-ext",
+      "esbuild",
+      "fsevents",
+      "sharp"
+    ]
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx,json,css}": [
